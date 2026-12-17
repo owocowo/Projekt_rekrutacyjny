@@ -1,0 +1,4 @@
+bool led_state
+int32 led_number
+---
+bool success
