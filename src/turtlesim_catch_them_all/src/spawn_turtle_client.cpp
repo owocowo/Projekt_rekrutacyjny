@@ -15,10 +15,10 @@ class SpawnTurtleClientNode : public rclcpp::Node
 public:
     SpawnTurtleClientNode() : Node("spawn_turtle_client")
     {
-        server_ = this->create_service<my_robot_interfaces::srv::CatchTurtle>("catch_turtle", // add two ints - nazwa serwisu
+        server_ = this->create_service<my_robot_interfaces::srv::CatchTurtle>("catch_turtle", // nazwa serwisu
                                                                  std::bind(&SpawnTurtleClientNode::callbackCatchTurtle, this,_1,_2 ));
     
-        client_killer = this -> create_client<turtlesim::srv::Kill>("kill"); // dajemy nazwe serwisu
+        client_killer = this -> create_client<turtlesim::srv::Kill>("kill");  // nazwa serwisu
 
 
 
@@ -45,7 +45,7 @@ public:
 
     void callKill(std::string name)
     {
-        while (!client_ -> wait_for_service(1s))
+        while (!client_killer -> wait_for_service(1s))
      {
         RCLCPP_WARN(this->get_logger(), "Waiting for server ...");
      }
