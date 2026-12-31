@@ -28,7 +28,7 @@ public:
                 "alive_turtles", 10,
                 std::bind(&TurtleControlerNode::aliveTurtlesCallback, this, std::placeholders::_1)
             );
-            client_ = this -> create_client<my_robot_interfaces::srv::CatchTurtle>("catch_turtle"); // dajemy nazwe serwisu
+            client_ = this -> create_client<my_robot_interfaces::srv::CatchTurtle>("catch_turtle"); // nazwa serwisu
     }
 
         void callCatchTurtle(std::string turtle_name)
@@ -63,9 +63,9 @@ public:
                 blad += (-2) * pi;
             }
             if(blad > 0)
-                msg.angular.z = 2.0 * (float)blad;
+                msg.angular.z = 3.0 * (float)blad;
             else
-                msg.angular.z = -2.0 * abs((float)blad);
+                msg.angular.z = -3.0 * abs((float)blad);
         }
         else
         {
@@ -74,7 +74,7 @@ public:
 
         if(d > 0.2)
         {
-            msg.linear.x = 0.8 * d;
+            msg.linear.x = 0.8 * d + 0.7;
         }
         else 
         {

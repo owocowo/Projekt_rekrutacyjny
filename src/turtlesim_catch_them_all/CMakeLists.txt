@@ -18,9 +18,13 @@ ament_target_dependencies(spawn_turtle_client rclcpp turtlesim my_robot_interfac
 add_executable(turtle_controler src/turtle_controler.cpp)
 ament_target_dependencies(turtle_controler rclcpp turtlesim my_robot_interfaces geometry_msgs)
 
+add_executable(turtle_follower src/turtle_follower.cpp)
+ament_target_dependencies(turtle_follower rclcpp turtlesim my_robot_interfaces geometry_msgs)
+
 install(TARGETS
   spawn_turtle_client
   turtle_controler
+  turtle_follower
   DESTINATION lib/${PROJECT_NAME}
 )
 

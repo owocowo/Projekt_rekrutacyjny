@@ -23,7 +23,7 @@ public:
 
 
         posePublisher_ = this->create_publisher<my_robot_interfaces::msg::TurtleArray>("alive_turtles", 10);
-        client_ = this -> create_client<turtlesim::srv::Spawn>("spawn"); // dajemy nazwe serwisu
+        client_ = this -> create_client<turtlesim::srv::Spawn>("spawn"); // nazwa serwisu
         timer_ = this->create_wall_timer(1s, std::bind(&SpawnTurtleClientNode::SpawnTimerCallback, this));
 
     }
