@@ -14,7 +14,10 @@ Po osiągnięciu określonej odległości od celu żółw zostaje złapany i usu
 
 Drugi żółw automatycznie podąża za głównym żółwiem, dostosowując kierunek i prędkość ruchu oraz utrzymując określoną odległość.
 
+rozszerzenia
 
+możliwość dodawania/usuwania kolejnych followerow 
+różne tryby podążania za głównym żółwiem
 
 Technologie i narzędzia
 
