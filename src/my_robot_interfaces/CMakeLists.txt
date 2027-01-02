@@ -16,7 +16,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/SetLed.srv"  
   "msg/Turtle.msg"
   "msg/TurtleArray.msg"
-  "srv/CatchTurtle.srv"  
+  "srv/CatchTurtle.srv"
+  "srv/PopulationChange.srv"  
  )
 
 ament_export_dependencies(rosidl_default_runtime)
